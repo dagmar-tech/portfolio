@@ -12,10 +12,10 @@ const config = {
   },
 
   url: 'https://dagmar-tech.github.io',
-  baseUrl: '/technical-writing-portfolio/',
+  baseUrl: '/portfolio/',
 
   organizationName: 'dagmar-tech',
-  projectName: 'technical-writing-portfolio',
+  projectName: 'portfolio',
 
   onBrokenLinks: 'throw',
 
