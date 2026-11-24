@@ -6,16 +6,16 @@ export default function Home() {
   return (
     <Layout
       title="Home"
-      description="Technical writing portfolio featuring tutorials and practical software projects."
+      description="Technical portfolio featuring technical support, troubleshooting, documentation, automation and conversational AI projects."
     >
       <header className={styles.hero}>
         <div className="container">
           <p className={styles.eyebrow}>
-            TECHNICAL WRITING · DOCUMENTATION · AUTOMATION
+            TECHNICAL SUPPORT · DOCUMENTATION · AUTOMATION
           </p>
 
           <h1 className={styles.title}>
-            Technical writing portfolio
+            Technical Portfolio
           </h1>
 
           <p className={styles.subtitle}>
@@ -213,7 +213,7 @@ export default function Home() {
           </p>
 
           <p>
-            <a href="https://github.com/dagmar-tech/technical-writing-portfolio">
+            <a href="https://github.com/dagmar-tech/portfolio">
               View the source files on GitHub →
             </a>
           </p>

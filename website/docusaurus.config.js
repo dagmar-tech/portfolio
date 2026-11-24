@@ -4,18 +4,18 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Technical writing portfolio',
-  tagline: 'Clear documentation that helps people get things done',
+  title: 'Dagmar Mikmekova | Technical Portfolio',
+  tagline: 'Technical problem-solving, documentation and automation',
 
   future: {
     v4: true,
   },
 
   url: 'https://dagmar-tech.github.io',
-  baseUrl: '/technical-writing-portfolio/',
+  baseUrl: '/portfolio/',
 
   organizationName: 'dagmar-tech',
-  projectName: 'technical-writing-portfolio',
+  projectName: 'portfolio',
 
   onBrokenLinks: 'throw',
 
@@ -57,7 +57,7 @@ const config = {
     },
 
     navbar: {
-      title: 'Technical writing portfolio',
+      title: 'Dagmar Mikmekova | Technical Portfolio',
       items: [
         {
           type: 'docSidebar',
@@ -66,7 +66,7 @@ const config = {
           label: 'Samples',
         },
         {
-          href: 'https://github.com/dagmar-tech/technical-writing-portfolio',
+          href: 'https://github.com/dagmar-tech/portfolio',
           label: 'GitHub',
           position: 'right',
         },
@@ -81,7 +81,7 @@ const config = {
           items: [
             {
               label: 'GitHub repository',
-              href: 'https://github.com/dagmar-tech/technical-writing-portfolio',
+              href: 'https://github.com/dagmar-tech/portfolio',
             },
           ],
         },
