@@ -148,6 +148,30 @@ export default function Home() {
             </article>
 
             <article className={styles.card}>
+              <p className={styles.cardCategory}>AI-ASSISTED REPORTING</p>
+
+              <h3>
+                <Link to="/docs/projects/product-education-pulse">
+                  Product Education Pulse
+                </Link>
+              </h3>
+
+              <p>
+                An AI-assisted reporting workflow that connects product
+                releases, documentation, educational assets, and customer
+                support questions to identify content gaps and prioritise
+                improvements.
+              </p>
+
+              <Link
+                className={styles.cardLink}
+                to="/docs/projects/product-education-pulse"
+              >
+                Explore project →
+              </Link>
+            </article>
+
+            <article className={styles.card}>
               <p className={styles.cardCategory}>E-LEARNING</p>
 
               <h3>

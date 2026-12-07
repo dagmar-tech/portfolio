@@ -38,6 +38,7 @@ const config = {
             'projects/troubleshooting-unexpected-search-results/README.md',
             'projects/troubleshooting-unexpected-search-results/instructional-design-rationale.md',
             'projects/persona-demo-lucia.md',
+            'projects/product-education-pulse/README.md',
           ],
           sidebarPath: './sidebars.js',
         },

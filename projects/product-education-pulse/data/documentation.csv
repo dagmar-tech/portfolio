@@ -1,0 +1,8 @@
+doc_id,title,feature_id,doc_type,status,last_modified_at,last_verified_at,owner
+DOC-101,Configure smart call routing,F-ROUTING,guide,published,2026-10-06,2026-10-10,Maya
+DOC-102,Understand routing priorities,F-ROUTING,article,published,2026-10-07,2026-10-12,Maya
+DOC-103,Use saved analytics views,F-ANALYTICS,article,published,2026-10-15,2026-10-26,Leo
+DOC-104,Configure recording retention,F-RECORDING,guide,draft,2026-10-24,,Nina
+DOC-105,Import contacts from CSV,F-CONTACTS,guide,published,2026-09-09,2026-09-11,Leo
+DOC-106,Read queue summary cards,F-QUEUES,article,published,2026-09-22,2026-09-23,Maya
+DOC-107,Routing troubleshooting,F-ROUTING,troubleshooting,published,2026-10-08,2026-10-11,Nina

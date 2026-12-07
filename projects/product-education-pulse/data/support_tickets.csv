@@ -1,0 +1,31 @@
+ticket_id,created_at,feature_id,topic,category,resolution_status,question_summary
+T-001,2026-09-03,F-CONTACTS,CSV import mapping,how_to,resolved,How do I map custom contact fields?
+T-002,2026-09-05,F-QUEUES,Queue dashboard filters,how_to,resolved,Where can I filter queue summaries?
+T-003,2026-09-09,F-CONTACTS,CSV import mapping,how_to,resolved,How do I map phone number columns?
+T-004,2026-09-12,F-CONTACTS,CSV import mapping,how_to,open,Why are some contact fields skipped?
+T-005,2026-09-15,F-QUEUES,Queue dashboard filters,how_to,resolved,Can I save a queue filter?
+T-006,2026-09-18,F-CONTACTS,CSV import mapping,how_to,resolved,How do I import a custom field?
+T-007,2026-09-20,F-QUEUES,Queue dashboard filters,how_to,resolved,How do I change the dashboard view?
+T-008,2026-09-24,F-CONTACTS,CSV import mapping,how_to,resolved,Which CSV date format is accepted?
+T-009,2026-09-27,F-QUEUES,Queue dashboard filters,how_to,escalated,Why is a queue missing from the summary?
+T-010,2026-10-02,F-ROUTING,Routing rule setup,how_to,resolved,How do I create a priority routing rule?
+T-011,2026-10-04,F-ROUTING,Routing rule setup,how_to,resolved,Can I route calls by business hours?
+T-012,2026-10-06,F-ROUTING,Routing rule setup,how_to,open,How do I set a fallback queue?
+T-013,2026-10-07,F-ROUTING,Routing rule setup,how_to,resolved,How can I prioritise VIP callers?
+T-014,2026-10-09,F-ROUTING,Routing rule setup,how_to,resolved,Can rules use caller language?
+T-015,2026-10-11,F-ROUTING,Routing rule setup,how_to,resolved,How do I test a routing condition?
+T-016,2026-10-13,F-ANALYTICS,Saved analytics views,how_to,resolved,How do I save a dashboard view?
+T-017,2026-10-15,F-ANALYTICS,Dashboard filters,how_to,open,Where did the date filter move?
+T-018,2026-10-16,F-ANALYTICS,Saved analytics views,how_to,resolved,Can I share a saved view with my team?
+T-019,2026-10-18,F-ANALYTICS,Dashboard filters,how_to,resolved,How do I filter by agent group?
+T-020,2026-10-20,F-ANALYTICS,Saved analytics views,how_to,resolved,Can saved views be edited?
+T-021,2026-10-24,F-RECORDING,Recording retention settings,how_to,open,Where can I change recording retention?
+T-022,2026-10-26,F-RECORDING,Recording retention settings,how_to,resolved,How long are recordings stored?
+T-023,2026-10-28,F-RECORDING,Recording retention settings,how_to,resolved,Can I set different retention periods?
+T-024,2026-10-30,F-RECORDING,Recording retention settings,how_to,open,Who can change recording retention?
+T-025,2026-11-02,F-RECORDING,Recording retention settings,how_to,resolved,Does retention apply to archived calls?
+T-026,2026-11-04,F-RECORDING,Recording retention settings,how_to,resolved,Can we export recordings before deletion?
+T-027,2026-10-08,F-ROUTING,Routing rule setup,bug,resolved,A routing rule did not trigger as expected.
+T-028,2026-10-19,F-ANALYTICS,Dashboard filters,bug,resolved,Dashboard filter selection did not persist.
+T-029,2026-10-25,F-RECORDING,Recording retention settings,other,open,Question about account permissions.
+T-030,2026-10-29,F-ROUTING,Routing rule setup,how_to,resolved,How do I duplicate an existing rule?

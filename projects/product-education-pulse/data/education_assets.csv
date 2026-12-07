@@ -1,0 +1,7 @@
+asset_id,title,feature_id,asset_type,status,last_verified_at
+EA-001,Smart routing walkthrough,F-ROUTING,video,published,2026-10-11
+EA-002,Routing rules interactive demo,F-ROUTING,interactive_demo,published,2026-10-12
+EA-003,Saved analytics views tutorial,F-ANALYTICS,tutorial,draft,
+EA-004,Recording retention quick guide,F-RECORDING,onboarding_guide,draft,
+EA-005,Contact import walkthrough,F-CONTACTS,video,published,2026-09-12
+EA-006,Queue dashboard tour,F-QUEUES,tutorial,published,2026-09-24

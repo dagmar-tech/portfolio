@@ -1,0 +1,6 @@
+release_id,release_date,release_name,feature_id,change_type,change_summary
+R-2026-101,2026-10-05,Smart Call Routing,F-ROUTING,major,Introduced rule-based routing conditions and priority queues.
+R-2026-102,2026-10-14,Team Analytics Update,F-ANALYTICS,behavior_change,Changed dashboard filters and added saved views.
+R-2026-103,2026-10-23,Call Recording Controls,F-RECORDING,minor,Added a retention setting to recording preferences.
+R-2026-090,2026-09-08,Contact Import Update,F-CONTACTS,behavior_change,Updated CSV import mapping and validation.
+R-2026-091,2026-09-21,Queue Dashboard,F-QUEUES,minor,Added queue-level summary cards.

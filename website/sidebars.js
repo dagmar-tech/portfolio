@@ -23,6 +23,7 @@ const sidebars = {
         'projects/troubleshooting-unexpected-search-results/README',
         'projects/troubleshooting-unexpected-search-results/instructional-design-rationale',
         'projects/persona-demo-lucia',
+        'projects/product-education-pulse/README',
       ],
     },
   ],
