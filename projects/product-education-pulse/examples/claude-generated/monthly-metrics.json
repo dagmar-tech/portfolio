@@ -1,0 +1,66 @@
+{
+  "mode": "monthly",
+  "reporting_month": "2026-10",
+  "comparison_month": "2026-09",
+  "releases_shipped": 3,
+  "released_feature_count": 3,
+  "published_documentation": {
+    "features_covered": 2,
+    "coverage_pct": 66.7,
+    "features_without_published_docs": [
+      "F-RECORDING"
+    ]
+  },
+  "documentation_verification_within_7_days": {
+    "features_verified": 1,
+    "coverage_pct": 33.3,
+    "features_not_verified_within_7_days": [
+      "F-ANALYTICS",
+      "F-RECORDING"
+    ],
+    "window_definition": "release date through release date + 6 calendar days, inclusive"
+  },
+  "published_education_assets": {
+    "features_covered": 1,
+    "coverage_pct": 33.3,
+    "features_without_published_assets": [
+      "F-ANALYTICS",
+      "F-RECORDING"
+    ]
+  },
+  "support_questions": {
+    "all_tickets_current_month": 19,
+    "how_to_tickets_current_month": 16,
+    "how_to_tickets_previous_month": 9,
+    "how_to_month_over_month_change": {
+      "current_month_count": 16,
+      "previous_month_count": 9,
+      "change": 7,
+      "change_pct": 77.8
+    },
+    "top_topics": [
+      {
+        "topic": "Routing rule setup",
+        "ticket_count": 8
+      },
+      {
+        "topic": "Recording retention settings",
+        "ticket_count": 5
+      },
+      {
+        "topic": "Dashboard filters",
+        "ticket_count": 3
+      },
+      {
+        "topic": "Saved analytics views",
+        "ticket_count": 3
+      }
+    ],
+    "topic_counts_are_ticket_counts": true
+  },
+  "limitations": [
+    "Ticket volume does not establish customer comprehension, adoption, or root cause.",
+    "A ticket is not attributed to a release unless the source data explicitly links it.",
+    "Coverage is based on feature mappings and published status in the supplied inventory."
+  ]
+}

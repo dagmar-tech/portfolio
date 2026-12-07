@@ -1,0 +1,30 @@
+{
+  "mode": "release",
+  "release_id": "R-2026-103",
+  "release_name": "Call Recording Controls",
+  "release_date": "2026-10-23",
+  "change_types": [
+    "minor"
+  ],
+  "change_summaries": [
+    "Added a retention setting to recording preferences."
+  ],
+  "features": [
+    {
+      "feature_id": "F-RECORDING",
+      "published_documentation": [],
+      "published_documentation_count": 0,
+      "verified_document_ids_within_7_days": [],
+      "verified_within_7_days": false,
+      "published_education_assets": [],
+      "published_education_asset_count": 0,
+      "how_to_tickets_in_14_day_window": 6,
+      "ticket_window": "2026-10-23 through 2026-11-05"
+    }
+  ],
+  "limitations": [
+    "Ticket counts are associated with features and a time window; they do not prove the release caused the questions.",
+    "Only published content is counted as customer-facing coverage.",
+    "A missing verification date is treated as unknown, not verified."
+  ]
+}

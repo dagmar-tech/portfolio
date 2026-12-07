@@ -127,6 +127,34 @@ The installable skill package is distributed separately as `product-education-pu
 
 For the latest requirements and availability, consult Anthropic's [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) and [authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices).
 
+## Claude Skill testing results
+
+The Claude Skill was tested using the four synthetic Acme Voice CSV datasets.
+Both reporting workflows completed successfully:
+
+| Test | Output | Result |
+|---|---|---|
+| Monthly reporting | [October 2026 Monthly Product Education Report](https://github.com/dagmar-tech/portfolio/blob/main/projects/product-education-pulse/examples/claude-generated/monthly-report.md) | Generated |
+| Release assessment | [Call Recording Release Impact Review](https://github.com/dagmar-tech/portfolio/blob/main/projects/product-education-pulse/examples/claude-generated/release-impact-review.md) | Generated |
+
+The corresponding machine-readable metrics are also included:
+
+- [Monthly metrics JSON](https://github.com/dagmar-tech/portfolio/blob/main/projects/product-education-pulse/examples/claude-generated/monthly-metrics.json)
+- [Release metrics JSON](https://github.com/dagmar-tech/portfolio/blob/main/projects/product-education-pulse/examples/claude-generated/release-metrics.json)
+
+The embedded metrics JSON in each report was checked against its corresponding
+standalone metrics file. Both matched exactly.
+
+**Validation scope:** this comparison verifies the embedded numerical metrics.
+It does not independently verify every natural-language statement or
+recommendation. Both reports remain drafts and require human review before use.
+
+These are actual outputs from testing the Claude Skill, rather than the
+illustrative reports in the `examples/` directory.
+
+See [Claude-generated test outputs](https://github.com/dagmar-tech/portfolio/blob/main/projects/product-education-pulse/examples/claude-generated/README.md)
+for additional context.
+
 ## Metric interpretation and limitations
 
 - Documentation verification is measured using the explicit `last_verified_at` date, not the last modified date.
